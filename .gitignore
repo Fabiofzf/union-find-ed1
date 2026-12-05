@@ -1,0 +1,39 @@
+# Arquivos objeto
+*.o
+*.obj
+
+# Executáveis gerados pelo projeto
+/union_find
+/union_find.exe
+/a.out
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.swo
+*~
+
+# Diretórios de compilação
+/build/
+/out/
+/dist/
+/cmake-build-*/
+
+# Configurações locais de IDEs
+/.idea/
+/.vscode/
+/.settings/
+/.project
+/.cproject
+
+# Arquivos de depuração
+*.dSYM/
+*.pdb
+*.ilk
+/core
+/core.[0-9]*
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
